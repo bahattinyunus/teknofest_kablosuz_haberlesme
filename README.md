@@ -264,3 +264,7 @@ Bu proje açık kaynaklıdır ve katkılara açıktır. Lütfen [CONTRIBUTING.md
 ## © Lisans
 
 MIT License - 2025 Bahattin Yunus Çetin.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
