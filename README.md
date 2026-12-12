@@ -10,14 +10,14 @@
 
 ![Project Banner](assets/teknofest_wireless_banner.png)
 
-# Wireless-Architect: Kablosuz Haberleşme ve RF Sistem Rehberi
+# HABERLEŞME MİMARI: Kablosuz Haberleşme ve RF Sistem Rehberi
 
 ![TEKNOFEST 2025](https://img.shields.io/badge/TEKNOFEST-2025-blue.svg)
 ![Category](https://img.shields.io/badge/Kategori-Kablosuz_Haberleşme-red.svg)
 ![Architect](https://img.shields.io/badge/Mimar-Bahattin_Yunus_Çetin-darkblue.svg)
 ![License](https://img.shields.io/badge/Lisans-MIT-green.svg)
 
-> **Wireless-Architect**, bir İT Mimarı'nın bakış açısıyla kablosuz ağlar, veri linkleri ve kesintisiz iletişim altyapıları üzerine kurgulanan kapsamlı bir ekosistemdir.
+> **HABERLEŞME MİMARI**, bir İT Mimarı'nın bakış açısıyla kablosuz ağlar, veri linkleri ve kesintisiz iletişim altyapıları üzerine kurgulanan kapsamlı bir ekosistemdir.
 > 
 > *“Haberleşmeyi sadece bir bağlantı değil, bir mimari eser olarak görüyoruz.”*
 
@@ -25,7 +25,7 @@
 
 ## 🌌 Vizyon ve Hikaye (Lore & Vision)
 
-Bugünün dünyasında veri, modern savunma ve sivil sistemlerin can damarıdır. Ancak bu damarlar; karıştırma (jamming), gürültü (noise) ve fiziksel engellerle sürekli tehdit altındadır. **Wireless-Architect**, bu tehditlere karşı sadece bir "radyo vericisi" değil, **kendi kendine karar verebilen, spektrumu analiz eden ve en zorlu koşullarda dahi kopmayan dijital otoyollar** inşa etme vizyonuyla doğdu.
+Bugünün dünyasında veri, modern savunma ve sivil sistemlerin can damarıdır. Ancak bu damarlar; karıştırma (jamming), gürültü (noise) ve fiziksel engellerle sürekli tehdit altındadır. **HABERLEŞME MİMARI**, bu tehditlere karşı sadece bir "radyo vericisi" değil, **kendi kendine karar verebilen, spektrumu analiz eden ve en zorlu koşullarda dahi kopmayan dijital otoyollar** inşa etme vizyonuyla doğdu.
 
 TEKNOFEST 2025 sahasına indiğimizde, hedefimiz sadece veri göndermek değil; o veriyi bir mimar titizliğiyle, güvenli ve zeki bir stack üzerinden hedefe ulaştırmaktır.
 
@@ -42,7 +42,7 @@ TEKNOFEST 2025 sahasına indiğimizde, hedefimiz sadece veri göndermek değil; 
 
 ## 📡 Haberleşme Mimarisi: Wireless Stack Deep-Dive
 
-Kablosuz bir sistem, rastgele dalga yaymak değil; katmanlı bir yapıyı yönetmektir. Wireless-Architect, bu yapıyı 4 ana sütun üzerinde kurar:
+Kablosuz bir sistem, rastgele dalga yaymak değil; katmanlı bir yapıyı yönetmektir. HABERLEŞME MİMARI, bu yapıyı 4 ana sütun üzerinde kurar:
 
 ### 1. Fiziksel Katman (PHY: Physical Layer)
 Sinyalin "hava" üzerindeki formudur.
@@ -188,7 +188,7 @@ Rakiplerle aramızdaki teknolojik farkı ve odak noktalarımızı aşağıdaki m
 
 ## 🚀 Stratejik Yol Haritası (Strategic Roadmap)
 
-Analizler sonucunda "Wireless-Architect" projesinin evrileceği vizyon:
+Analizler sonucunda "HABERLEŞME MİMARI" projesinin evrileceği vizyon:
 
 1.  **Level 1 (Basic RF):** LoRa/ESP-Now ile temel paket iletimi ve Link Budget hesaplama (Mevcut Durum).
 2.  **Level 2 (Resilient COMM):** FHSS (Frekans Atlama) ve Dinamik Paket Boyutu (Adaptive Payload) ile gürültü direnci oluşturma.
